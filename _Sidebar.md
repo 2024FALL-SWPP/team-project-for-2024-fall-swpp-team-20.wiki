@@ -5,6 +5,7 @@
 * [241019](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241019)
 * [241028](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241028)
 * [241102](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241102)
+* [241104](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241104)
 
 
 **프로젝트 관련 문서**
