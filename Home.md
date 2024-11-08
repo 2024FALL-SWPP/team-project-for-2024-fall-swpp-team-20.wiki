@@ -1,1 +1,26 @@
-Welcome to the team-project-for-2024-fall-swpp-team-20(팽이가 뺑글뺑글) wiki!
+Welcome to team20 Wiki
+
+## Team info
+
+|Name|Email|
+|--|--|
+|김건희||
+|김우현||
+|송선우||
+|엄준우||
+|최진호||
+
+## Project Proposals
+* [프로젝트 제안 문서_최초](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/프로젝트제안문서_최초)
+* [프로젝트 세부 개발계획서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/프로젝트-세부-개발계획서)
+* [프로젝트 제안 문서 Google Docs 링크](https://docs.google.com/document/d/1J9H3lBt7RC9zSxZc7SE9ZmqA1eCKb4ARrUtiBk98eXk/edit?usp=sharing)↗
+
+## 뺑글뺑글 회의록
+* [241007](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241007)
+* [241012](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241012)
+* [241014](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241014)
+* [241019](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241019)
+* [241028](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241028)
+* [241102](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241102)
+* [241104](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241104)
+
