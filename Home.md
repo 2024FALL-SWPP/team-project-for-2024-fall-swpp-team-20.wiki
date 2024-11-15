@@ -4,7 +4,7 @@ Welcome to team20 Wiki
 
 |Name|Email|
 |--|--|
-|김건희||
+|김건희|gunhee2001@snu.ac.kr|
 |김우현||
 |송선우||
 |엄준우||
