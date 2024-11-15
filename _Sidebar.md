@@ -4,15 +4,7 @@
 * [프로젝트 제안 문서 Google Docs 링크](https://docs.google.com/document/d/1J9H3lBt7RC9zSxZc7SE9ZmqA1eCKb4ARrUtiBk98eXk/edit?usp=sharing) ↗
 
 
+**Submissions**
 
-**팽이가 뺑글뺑글 회의록**
-* [241007](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241007)
-* [241012](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241012)
-* [241014](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241014)
-* [241019](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241019)
-* [241028](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241028)
-* [241102](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241102)
-* [241104](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241104)
-* [241111](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241111)
-* [241113](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241113)
-
+* [스프린트 1](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/sprint1)
+* [스프린트 2](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/sprint2)
