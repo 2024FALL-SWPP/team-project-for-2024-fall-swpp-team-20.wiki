@@ -1,2 +1,68 @@
 # Sprint 2 - 디자인 패턴
 
+스프린트 2 후반부(11/13-11/19)에는 기존 코드 개발과 더불어서 수업시간에 배운 디자인 패턴을 적용하기 위해 코드를 리팩토링 하는 과정을 거쳤습니다. 이 작업으로 적용된 디자인 패턴은 다음과 같습니다.
+
+## SOLID Principles
+코드를 리팩토링 하는 과정에서 가장 우선적으로 고려한 것은 SOLID 원칙에 맞도록 설계하는 것이었습니다. 이 과정에서 다음과 같은 코드 수정이 있었습니다.
+
+### Single Responsiblity Principle
+
+  원래 코드에서 `PlayManager`가 담당하던 역할은 다음과 같습니다.
+- BedInteration 관련 함수 (잠 자기, 깨우기)
+- Stage 관련 함수(Init stage, succeed, fail 등)
+- `ChangeLandscape()` : 바깥 풍경 설정
+- `ToggleCanInteract()` : 플레이어의 입력을 받을지 여부 설정
+
+SRP를 만족하기 위해서, `LandscapeManager`, `StageManager`, `BedInterationManager`로 각각의 기능을 나누었습니다.
+이후 `PlayManager` 는 삭제하였습니다.
+
+### Open-Closed Principle
+
+게임 내 이상현상(Anomaly)은 Open-Closed Principle을 준수하도록 설계되었습니다.
+우선, `Anomaly`라는 부모 클래스를 정의하고, 각 이상현상 클래스는 이를 상속받아 Map에 이상현상을 적용하는 `Apply()` 메서드를 override하도록 구현하였습니다.
+
+이러한 구조는 새로운 이상현상을 추가할 때 기존 코드를 수정하지 않고도 새로운 클래스만 추가함으로써 기능 확장이 가능하도록 설계된 것입니다.
+특히, 복잡한 이상현상 구현이 필요한 경우에도 `Apply()` 외의 추가 메서드를 활용해 구현을 간소화할 수 있도록 확장성을 고려하였습니다.
+
+### Liskov Substitution Principle
+
+
+### Interface Segregation Principle
+### Dependency Inversion Principle
+
+Dependency Inversion Principle을 만족하기 위해서, 맵에 Interatable한 오브젝트를 만들 때 `IInteractable` 인터페이스를 상속받도록 했습니다.
+
+``` c#
+public interface IInteractable
+{
+    void Interact(GameObject obj);
+}
+```
+
+
+
+## Singleton Pattern
+게임의 진행상황을 총괄적으로 관리하는 GameManager 오브젝트의 경우, 게임 시작 화면에서부터 게임 플레이화면에 이르기까지 하나의 객체로 해결하기를 원했습니다. 따라서 GameManager 오브젝트에 Singleton Pattern을 적용하였습니다.
+
+``` c#
+public class GameManager
+{
+    private volatile static GameManager instance;
+	...
+
+	public static GameManager GetInstance() {
+        if (instance == null) {
+            instance = new GameManager();
+            instance.Initialize();
+        }
+        return instance;
+    }
+	...
+}
+```
+
+위와 같이 작성되었기 때문에 다른 오브젝트에서 GameManager에 접근해야 하는 일이 생길 때, GameManager.GetInstance()로 접근할 수 있습니다.
+
+## Iterator Pattern
+
+##
