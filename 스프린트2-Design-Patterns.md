@@ -26,6 +26,20 @@ SRP를 만족하기 위해서, `LandscapeManager`, `StageManager`, `BedInteratio
 
 ### Liskov Substitution Principle
 
+이상현상을 구현할 때, 어려운 이상현상들은 파훼하는 방법을 사용자에게 알려주어야 했습니다. 그래서 이 경우에 어려운 이상현상들을 랩탑에서 설명하기 위한 `SetHardAnomalyCodeForLaptop()`함수가 필요하였고, 따라서 이를 Anomaly 추상 클래스에 선언하려고 하였습니다. 하지만 쉬운 이상현상들은 이 함수를 구현하거나 호출할 일이 없기 때문에, LSP를 지키기 위해 Anomaly를 상속받는 HardAnomaly 추상 클래스를 만들어 이를 보완하였습니다.
+
+``` c#
+public abstract class Anomaly
+{
+    public abstract void Apply(GameObject map);
+}
+
+public abstract class HardAnomaly : Anomaly
+{
+    public Laptop laptop;
+    public abstract void SetHardAnomalyCodeForLaptop();
+}
+```
 
 ### Interface Segregation Principle
 ### Dependency Inversion Principle
@@ -39,7 +53,17 @@ public interface IInteractable
 }
 ```
 
+이후 플레이어가 해당 오브젝트와 상호작용 하려고 할 때, RayTracing으로 오브젝트를 가져온 다음, IInteractable의 `Interact()` 함수를 호출하도록 하여 DIP를 지키도록 하였습니다.
 
+```c#
+public void OnObjectInteraction(InputAction.CallbackContext value) {
+        if (GameManager.GetInstance().GetState() != GameState.Playing) return;
+        if (immInteractable) {
+            GameObject target = hit.transform.gameObject;
+            target.GetComponent<IInteractable>().Interact(target);
+        }
+    }
+```
 
 ## Singleton Pattern
 게임의 진행상황을 총괄적으로 관리하는 GameManager 오브젝트의 경우, 게임 시작 화면에서부터 게임 플레이화면에 이르기까지 하나의 객체로 해결하기를 원했습니다. 따라서 GameManager 오브젝트에 Singleton Pattern을 적용하였습니다.
