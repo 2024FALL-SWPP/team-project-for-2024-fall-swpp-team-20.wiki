@@ -18,7 +18,10 @@ SRP를 만족하기 위해서, `LandscapeManager`, `StageManager`, `BedInteratio
 
 마찬가지로, 사물과 Interaction을 담당하는 코드가 Camera가 보고 있는 방향과 밀접한 관련이 있기 때문에, `CameraController`에서 관리하고 있었습니다. 하지만 이 방식도 SRP를 만족하지 않기 때문에 `CameraController`와 `InteractionHandler`의 두 코드로 분리하여 기능을 나누었습니다.
 
+리팩토링 결과 클래스 다이어그램은 이렇게 그려집니다.
 
+![PlayManager](https://github.com/user-attachments/assets/b00e6e87-5174-42d2-ad37-7b176d4da70b)
+![CameraController](https://github.com/user-attachments/assets/614e147c-966b-4342-b045-8b54b86ef004)
 
 ### Open-Closed Principle
 
