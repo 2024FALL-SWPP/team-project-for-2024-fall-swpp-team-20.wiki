@@ -16,6 +16,10 @@
 SRP를 만족하기 위해서, `LandscapeManager`, `StageManager`, `BedInterationManager`로 각각의 기능을 나누었습니다.
 이후 `PlayManager` 는 삭제하였습니다.
 
+마찬가지로, 사물과 Interaction을 담당하는 코드가 Camera가 보고 있는 방향과 밀접한 관련이 있기 때문에, `CameraController`에서 관리하고 있었습니다. 하지만 이 방식도 SRP를 만족하지 않기 때문에 `CameraController`와 `InteractionHandler`의 두 코드로 분리하여 기능을 나누었습니다.
+
+
+
 ### Open-Closed Principle
 
 게임 내 이상현상(Anomaly)은 Open-Closed Principle을 준수하도록 설계되었습니다.
@@ -86,7 +90,3 @@ public class GameManager
 ```
 
 위와 같이 작성되었기 때문에 다른 오브젝트에서 GameManager에 접근해야 하는 일이 생길 때, GameManager.GetInstance()로 접근할 수 있습니다.
-
-## Iterator Pattern
-
-##
