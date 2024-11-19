@@ -48,7 +48,6 @@ public abstract class HardAnomaly : Anomaly
 }
 ```
 
-### Interface Segregation Principle
 ### Dependency Inversion Principle
 
 Dependency Inversion Principle을 만족하기 위해서, 맵에 Interatable한 오브젝트를 만들 때 `IInteractable` 인터페이스를 상속받도록 했습니다.
