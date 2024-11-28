@@ -8,3 +8,4 @@
 
 * [스프린트 1](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/sprint1)
 * [스프린트 2](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/sprint2)
+* [스프린트 3](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Sprint3)
