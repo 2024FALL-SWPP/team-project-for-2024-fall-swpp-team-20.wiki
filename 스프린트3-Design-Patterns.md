@@ -70,6 +70,25 @@ public void OnObjectInteraction(InputAction.CallbackContext value) {
     }
 ```
 
+스프린트 3에서 구현한 Chess Anomaly에서도, 각 체스 기물들이 `ChessPieceBehaviour` Abstract Class를 상속받습니다. 따라서 플레이어와 데미지를 주고 받을 때, 플레이어는 각 기물에 데미지를 주도록 구현한 것이 아니라, `ChessPieceBehaviour`에 데미지를 줄 수 있도록 설계되었습니다. 플레이어가 마우스 클릭으로 총알을 체스 기물에 맞추게 되면, 다음과 같은 코드가 호출됩니다.
+
+``` cs
+    private void OnTriggerEnter(Collider other)
+    {
+        string tag = other.tag;
+        if (other.CompareTag("ChessPiece"))
+        {
+            ChessPieceBehaviour cpb = other.GetComponent<ChessPieceBehaviour>();
+            if (!cpb.activated) return;
+            cpb.Hurt(1);
+            Destroy(gameObject);
+        }
+        else if (tag == "ChessWalls") Destroy(gameObject);
+    }
+```
+
+플레이어와 체스 말 사이에 데미지를 넣는 방식을 Base Class를 통해 함수를 호출하는 방식으로 구현해 DIP를 지키도록 하였습니다.
+
 ## Singleton Pattern
 게임의 진행상황을 총괄적으로 관리하는 GameManager 오브젝트의 경우, 게임 시작 화면에서부터 게임 플레이화면에 이르기까지 하나의 객체로 해결하기를 원했습니다. 따라서 GameManager 오브젝트에 Singleton Pattern을 적용하였습니다.
 
