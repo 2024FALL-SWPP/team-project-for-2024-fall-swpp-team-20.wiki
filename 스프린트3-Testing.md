@@ -37,9 +37,19 @@ public IEnumerator ManagersAreLoadedInGameScene()
 
 이 과정은 모든 개발자가 커밋 전에 Unity Editor에서 테스트를 눌러보거나, PM이 모든 PR을 리뷰할 때 마다 수동 테스트와 더불어 자동 테스트도 진행해야하는 번거로움이 있습니다. 따라서 프로젝트의 Github 레포지토리에 Github Action인 [Unity GameCI](https://game.ci/)를 추가하여 이 과정을 더 편리하게 진행할 수 있도록 설정하였습니다.
 
+위 테스트를 사용하면, 각 PR 마다 Github의 가상 환경에서 Unity 프로젝트가 잘 빌드 되는지, 작성한 테스트가 잘 통과 되는지 확인할 수 있기 때문에 모든 프로젝트 팀원들의 컴퓨터에서 충돌없이 잘 빌드될 수 있도록 프로젝트를 유지할 수 있습니다.
+
 ## 수동 테스트
 
 게임 개발의 경우 자동화 할 수 있는 테스트는 굉장히 제한적입니다. 게임을 플레이해보아야만 확인할 수 있는 테스트에 대해서는 수동으로 테스트를 진행하였습니다. PM은 각 PR을 리뷰하기 전에 로컬에 해당 branch를 Pull하고, Unity Editor에서 게임을 플레이하면서 원하는 기능이 잘 구현되었는지 확인한 뒤에 코드 리뷰를 진행하였습니다.
 
+수동 테스트에서 피드백을 통해 수정된 PR은 다음에 있습니다.
 
 
+프로젝트의 모든 PR은 merge하기 전에 PM이 Unity Editor에서 수동으로 기능에 대한 테스트를 진행합니다.
+테스트 결과 문제가 있어 피드백한 PR들은 여기에 정리되어 있습니다.
+
+| PR # | 테스트 피드백 링크 |
+|PR #88(https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/pull/88): 코드 리팩토링 | [Slack Link](https://2024fallswppimo.slack.com/archives/C07JD065SKF/p1731663971726789) |
+|PR #127(https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/pull/127): 맵 에셋 수정 | [Slack Link](https://2024fallswppimo.slack.com/archives/C07Q8K69QQP/p1732506661298019) |
+|PR #144(https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/pull/144): 사람 애니메이션 수정 | [Slack Link](https://2024fallswppimo.slack.com/archives/C07JD065SKF/p1732768894713689) |
