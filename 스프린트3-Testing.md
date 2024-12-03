@@ -1,3 +1,45 @@
-# Sprint 3 - 테스팅
+# Sprint 3 - Testing
 
-스프린트 3에서는 테스팅을 진행하였습니다. 이 문서는 테스팅에 대해서 설명하고 있습니다.
+이 문서는 프로젝트 Don't Sleep에서 진행한 테스팅에 대해서 설명하고 있습니다.
+
+## Unity Test Framework
+
+Unity는 기본적으로 프로젝트 테스트를 위해 Unity Test Framework를 지원하고 있습니다. 해당 프레임워크를 사용하면 게임 플레이와 관련된 테스트를 **PlayMode**에서, 에디터와 관련된 내용을 **EditTest**에서 진행할 수 있습니다. 저희 프로젝트에서는 게임 플레이와 관련된 테스트를 위해 PlayMode Test기능을 활용하고 있습니다.
+
+게임의 전체적인 기능을 담당하는 코드를 포함하는 Assembly Definition 파일을 프로젝트의 `/Assets/` 디렉토리에 생성하고, `/TestPlayMode/` 디렉토리에 테스트 관련 Assembly Definition 파일을 새로 생성해주었습니다. 이렇게 설정하여 게임 파일에는 테스트 코드가 포함되지 않고, 테스트 파일은 게임 어셈블리를 참조하여 게임의 전체적인 기능에 대한 테스트를 진행할 수 있습니다.
+
+## 테스트 진행 사항
+
+프로젝트를 진행하면서 각 오브젝트에서 `FindObjectByType()`, `GetComponent<>()` 등의 함수를 통해서 다른 오브젝트를 참조해서 사용하는 일이 많았습니다. 특히 `GameManager`는 `PlayerController`, `StageManager`, `UIManager` 등 게임에서 중요한 역할을 담당하는 오브젝트를 참조하고 있습니다. 따라서 해당 오브젝트를 제대로 참조하지 못하고 `null` 값을 참조하고 있는 경우, 게임의 플레이에 큰 영향을 끼칠 수 있고, 게임을 실행하고 있는 도중 크래시가 나는 등의 오류가 생길 수 있습니다. 따라서 `GameManager`가 게임 시작 이후 이런 오브젝트를 잘 레퍼런스 하고 있는지가 중요한 테스트 요소 중 하나였고, 매번 눈으로 확인하기는 어려웠기 때문에 Unity Test Framework를 이용하여 다음과 같은 테스트를 작성하였습니다.
+
+``` cs
+[UnityTest]
+public IEnumerator ManagersAreLoadedInGameScene()
+{
+    yield return SceneManager.LoadSceneAsync("GameScene");
+
+    GameManager gameManager = GameObject.FindObjectOfType<GameManager>();
+
+    Assert.IsNotNull(gameManager, "GameManager가 로드되지 않았습니다.");
+    Assert.IsNotNull(gameManager.player, "player를 레퍼런스하고 있지 않습니다.");
+    Assert.IsNotNull(gameManager.stageManager, "StageManager를 레퍼런스하고 있지 않습니다.");
+    Assert.IsNotNull(gameManager.bedInteractionManager, "BedInteractionManager를 레퍼런스하고 있지 않습니다.");
+    Assert.IsNotNull(gameManager.um, "UIManager를 레퍼런스하고 있지 않습니다.");
+    Assert.IsNotNull(gameManager.sm, "SoundManager를 레퍼런스하고 있지 않습니다.");
+}
+```
+
+이렇게 테스트를 작성하면 Unity Editor의 Test Runner 창에서 테스트 진행 버튼을 누를 때 마다 손쉽게 테스트를 진행할 수 있었습니다.
+
+이외에도 게임 시작 버튼을 눌렀을 때 원하는 씬이 잘 로드되고 로드된 씬에서 `GameManager`가 적절한 오브젝트를 잘 레퍼런스 하고 있는지, 이상현상 구현을 위해 `ObjectStorage` 클래스에 저장한 오브젝트는 Dangling Pointer가 되지 않는 지 등에 대한 테스트를 자동화하였습니다.
+
+## Unity GameCI
+
+이 과정은 모든 개발자가 커밋 전에 Unity Editor에서 테스트를 눌러보거나, PM이 모든 PR을 리뷰할 때 마다 수동 테스트와 더불어 자동 테스트도 진행해야하는 번거로움이 있습니다. 따라서 프로젝트의 Github 레포지토리에 Github Action인 [Unity GameCI](https://game.ci/)를 추가하여 이 과정을 더 편리하게 진행할 수 있도록 설정하였습니다.
+
+## 수동 테스트
+
+게임 개발의 경우 자동화 할 수 있는 테스트는 굉장히 제한적입니다. 게임을 플레이해보아야만 확인할 수 있는 테스트에 대해서는 수동으로 테스트를 진행하였습니다. PM은 각 PR을 리뷰하기 전에 로컬에 해당 branch를 Pull하고, Unity Editor에서 게임을 플레이하면서 원하는 기능이 잘 구현되었는지 확인한 뒤에 코드 리뷰를 진행하였습니다.
+
+
+
