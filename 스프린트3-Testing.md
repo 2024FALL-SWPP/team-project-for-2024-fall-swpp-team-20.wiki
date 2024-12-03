@@ -41,6 +41,8 @@ public IEnumerator ManagersAreLoadedInGameScene()
 
 현재 프로젝트의 `feat/137-add-test-files` 브랜치에 자동화 테스트 파일이 작성되어 있으나, 해당 테스트가 Github의 가상 환경에서는 정상적으로 통과되지 않습니다. 프로젝트의 Map에 `.blend` 파일을 인식하지 못하는 문제가 있는 것으로 확인했습니다. 따라서 해당 파일을 `.fbx` 파일로 변환한 후에 자동화 테스트 branch를 `develop` 에 merge할 예정입니다. 현재는 프로젝트가 정상적으로 빌드되는지 여부만 자동으로 확인하고 있습니다.
 
+![image](https://github.com/user-attachments/assets/2bbcbd79-6cf3-4074-af87-f134972d87f0)
+
 ## 수동 테스트
 
 게임 개발의 경우 자동화 할 수 있는 테스트는 굉장히 제한적입니다. 게임을 플레이해보아야만 확인할 수 있는 테스트에 대해서는 수동으로 테스트를 진행하였습니다. PM은 각 PR을 리뷰하기 전에 로컬에 해당 branch를 Pull하고, Unity Editor에서 게임을 플레이하면서 원하는 기능이 잘 구현되었는지 확인한 뒤에 코드 리뷰를 진행하였습니다.
