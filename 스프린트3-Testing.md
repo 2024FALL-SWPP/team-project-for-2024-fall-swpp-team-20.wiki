@@ -41,6 +41,9 @@ public IEnumerator ManagersAreLoadedInGameScene()
 
 현재 프로젝트의 `feat/137-add-test-files` 브랜치에 테스트 파일이 작성되어 있으나, 해당 테스트가 Github의 가상 환경에서는 정상적으로 통과되지 않습니다. 프로젝트의 Map에 `.blend` 파일을 인식하지 못하는 문제가 있는 것으로 확인했습니다. 따라서 해당 파일을 `.fbx` 파일로 변환한 후에 자동화 테스트 branch를 `develop` 에 merge할 예정입니다. 현재는 프로젝트가 정상적으로 빌드되는지 여부만 자동으로 확인하고 있습니다.
 
+(12/4 작업내용 일부 포함)
+프로젝트가 정상적으로 빌드될 수 있도록 수정한 뒤에 GameCI에서 Unity Test Framework를 통해 진행된 테스트들을 확인한 결과, 모두 잘 진행되어야만 Github Action을 통과하는 것을 확인할 수 있었습니다. 다음 그림과 같이 작성한 테스트를 실행하고 테스트가 잘 통과하는지 여부를 자동으로 체크해주는 모습을 확인할 수 있습니다.
+
 ![image](https://github.com/user-attachments/assets/2bbcbd79-6cf3-4074-af87-f134972d87f0)
 
 ## 수동 테스트
