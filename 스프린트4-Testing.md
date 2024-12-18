@@ -47,6 +47,8 @@ public IEnumerator ManagersAreLoadedInGameScene()
 
 ![image](https://github.com/user-attachments/assets/c769162a-8869-4147-b86a-22b8f20ebef7)
 
+스프린트 4에서 Github Action을 하나 더 추가하여 Deployment 또한 자동화 했습니다. GameCI를 이용해서 빌드 테스트 이후에, 해당 빌드를 Github Pages를 활용하여 배포할 수 있도록 하는 스크립트를 작성하였기 때문에, `main` 브랜치에 머지된 게임 코드는 해당 자동화 스크립트를 통해 WebGL로 빌드되고, Github Pages를 통해 배포되어 [여기](https://2024fall-swpp.github.io/team-project-for-2024-fall-swpp-team-20/)에서 게임을 실행해볼 수 있습니다.
+
 ## 수동 테스트
 
 게임 개발의 경우 자동화 할 수 있는 테스트는 굉장히 제한적입니다. 게임을 플레이해보아야만 확인할 수 있는 테스트에 대해서는 수동으로 테스트를 진행하였습니다. PM은 각 PR을 리뷰하기 전에 로컬에 해당 branch를 Pull하고, Unity Editor에서 게임을 플레이하면서 원하는 기능이 잘 구현되었는지 확인한 뒤에 코드 리뷰를 진행하였습니다.
