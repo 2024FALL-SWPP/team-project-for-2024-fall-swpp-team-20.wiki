@@ -43,7 +43,6 @@ public IEnumerator ManagersAreLoadedInGameScene()
 
 ![image](https://github.com/user-attachments/assets/2bbcbd79-6cf3-4074-af87-f134972d87f0)
 
-(12/4 작업내용 일부 포함)
 프로젝트가 정상적으로 빌드될 수 있도록 수정한 뒤에 GameCI에서 Unity Test Framework를 통해 진행된 테스트들을 확인한 결과, 모두 잘 진행되어야만 Github Action을 통과하는 것을 확인할 수 있었습니다. 다음 그림과 같이 작성한 테스트를 실행하고 테스트가 잘 통과하는지 여부를 자동으로 체크해주는 모습을 확인할 수 있습니다.
 
 ![image](https://github.com/user-attachments/assets/c769162a-8869-4147-b86a-22b8f20ebef7)

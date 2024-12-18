@@ -28,3 +28,4 @@ Welcome to team20 Wiki
 * [241120](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241120)
 * [241127](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241127)
 * [241202](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241202)
+* [241211](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/241211)
