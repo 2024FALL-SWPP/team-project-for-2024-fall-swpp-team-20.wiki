@@ -1,4 +1,4 @@
-# Sprint 3 - Testing
+# Sprint 4 - Testing
 
 이 문서는 프로젝트 Don't Sleep에서 진행한 테스팅에 대해서 설명하고 있습니다.
 
