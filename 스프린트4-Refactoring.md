@@ -1,5 +1,18 @@
 # Sprint 4 - Refactoring
 
+## 디자인 패턴 적용을 위한 코드 리팩토링
+
+원래 코드에서 `PlayManager`가 담당하던 역할은 다음과 같습니다.
+- BedInteration 관련 함수 (잠 자기, 깨우기)
+- Stage 관련 함수(Init stage, succeed, fail 등)
+- `ChangeLandscape()` : 바깥 풍경 설정
+- `ToggleCanInteract()` : 플레이어의 입력을 받을지 여부 설정
+
+SRP를 만족하기 위해서, `LandscapeManager`, `StageManager`, `BedInterationManager`로 각각의 기능을 나누었습니다.
+이후 `PlayManager` 는 삭제하였습니다.
+
+마찬가지로, 사물과 Interaction을 담당하는 코드가 Camera가 보고 있는 방향과 밀접한 관련이 있기 때문에, `CameraController`에서 관리하고 있었습니다. 하지만 이 방식도 SRP를 만족하지 않기 때문에 `CameraController`와 `InteractionHandler`의 두 코드로 분리하여 기능을 나누었습니다. ([PR #88](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/pull/88))
+
 ## 코드 중복 방지
 
 ### 1. Anomaly에서 각각 불러왔던 `storage = map.GetComponent<ObjectStorage>();` 코드를 Anomaly.cs의 Anomaly 클래스로 옮김
