@@ -8,20 +8,21 @@
 
 ## 스프린트 1 번다운차트
 
-<img width="598" alt="Screenshot 2024-11-07 at 1 12 01 PM" src="https://github.com/user-attachments/assets/c036a4fd-4fed-4b4e-ae1b-a91d0305348d">
+<img width="450" alt="Screenshot 2024-11-07 at 1 12 01 PM" src="https://github.com/user-attachments/assets/c036a4fd-4fed-4b4e-ae1b-a91d0305348d">
 
 ## 스프린트 2 번다운차트
 
-<img width="433" alt="Screenshot 2024-11-19 at 9 56 26 PM" src="https://github.com/user-attachments/assets/e0928f26-41bd-4a56-ad3d-23774d19bea7">
+<img width="450" alt="Screenshot 2024-11-19 at 9 56 26 PM" src="https://github.com/user-attachments/assets/e0928f26-41bd-4a56-ad3d-23774d19bea7">
 
 ## 스프린트 3 번다운차트
 
-![image](https://github.com/user-attachments/assets/c1a166a4-305b-48ef-8a03-dfa8b13a5361)
+<img width="450" alt="Image" src="https://github.com/user-attachments/assets/c1a166a4-305b-48ef-8a03-dfa8b13a5361" />
+
 스프린트 3의 번다운 차트입니다. 전체적으로 비슷한 추이를 보이지만 P19(Chess Anomaly 구현)의 소요시간을 잘못 예측해 12/3일에 크게 차이나는 모습을 볼 수 있습니다. 또한 스프린트 3 예상 시간에 비해 실제로 걸린 시간은 21시간 정도 더 걸렸기 때문에 스프린트 4에서는 각 Task에 대해 시간을 넉넉하게 잡아야 함을 확인했습니다.
 
 ## 스프린트 4 번다운차트
 
-<img width="433" alt="Screenshot 2024-12-19 at 2 37 07 PM" src="https://github.com/user-attachments/assets/1d41aaaf-43b4-495f-a682-eb2de09b8f5a" />
+<img width="450" alt="Screenshot 2024-12-19 at 2 37 07 PM" src="https://github.com/user-attachments/assets/1d41aaaf-43b4-495f-a682-eb2de09b8f5a" />
 
 스프린트 4의 번다운 차트입니다. 전체적으로 비슷한 추이를 보이지만 팀원들의 시험기간이 몰려있는 스프린트 초반에는 작업이 더디게 진행된 것을 확인할 수 있습니다. 따라서 스프린트 후반에 작업을 몰아서 하게 된 경향을 확인할 수 있습니다.
 
