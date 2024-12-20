@@ -10,6 +10,16 @@ Welcome to team20 Wiki
 |엄준우|junu123456@snu.ac.kr|
 |최진호|dandyday31@snu.ac.kr|
 
+## Final Submissions
+|제출 문서|
+|:--|
+|[계획 회의 보고서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Final-계획-회의-보고서)|
+|[일별 태스크 진행 요약](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Final-일별-태스크-진행-요약)|
+|[디자인 패턴](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Final-Design-Patterns)|
+|[테스팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Final-Testing)|
+|[리팩토링](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Final-Refactoring)|
+|[회고 회의 보고서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/Final-회고-회의-보고서)|
+
 ## Project Proposals
 * [프로젝트 제안 문서_최초](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/프로젝트제안문서_최초)
 * [프로젝트 세부 개발계획서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-20/wiki/프로젝트-세부-개발계획서)
